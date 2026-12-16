@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Замовити лендинг — Kern Studio</title>
-  <meta name="description" content="Лендинг під ключ для малого бізнесу: два тарифи, фіксовані строки, заявка з телефона. Kern Studio.">
+  <meta name="description" content="Замовлення лендингу в Kern Studio: два тарифи з фіксованою ціною і строком, заявка за хвилину.">
   <meta name="theme-color" content="#0A0A0A">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,7 +16,7 @@
 <body data-title-key="order.meta.title" data-description-key="order.meta.description">
   <a class="skip-link" href="#main" data-i18n="skip">Перейти до змісту</a>
 
-  <!-- ===== Header ===== -->
+  <!-- ===== Header: те саме меню, що й на головній ===== -->
   <header class="header" id="header">
     <div class="container header__inner">
       <a href="index.html" class="logo" aria-label="Kern Studio">
@@ -24,11 +24,13 @@
       </a>
 
       <nav class="nav" id="nav" aria-label="Main">
-        <a href="index.html" class="nav__link" data-i18n="nav.home">Головна</a>
         <a href="index.html#services" class="nav__link" data-i18n="nav.services">Послуги</a>
         <a href="index.html#build" class="nav__link" data-i18n="nav.build">Конфігуратор</a>
+        <a href="index.html#process" class="nav__link" data-i18n="nav.process">Процес</a>
+        <a href="index.html#works" class="nav__link" data-i18n="nav.works">Роботи</a>
+        <a href="index.html#faq" class="nav__link" data-i18n="nav.faq">FAQ</a>
         <a href="order.html" class="nav__link" aria-current="page" data-i18n="nav.order">Замовити</a>
-        <a href="#order-form" class="btn btn--primary nav__cta" data-i18n="order.cta">Замовити лендинг</a>
+        <a href="index.html#contact" class="btn btn--primary nav__cta" data-i18n="cta.discuss">Обговорити проєкт</a>
       </nav>
 
       <div class="header__actions">
@@ -44,67 +46,60 @@
   </header>
 
   <main id="main">
-    <!-- ===== Hero: що продаємо, для кого, який результат ===== -->
-    <section class="hero order-hero" id="top">
-      <div class="container hero__grid">
-        <div class="hero__content">
-          <a href="index.html" class="back-link" data-i18n="order.back">← На головну</a>
-          <p class="eyebrow" data-i18n="order.eyebrow">Замовлення · Лендинг під ключ</p>
-          <h1 class="hero__title order-hero__title">
-            <span data-i18n="order.title1">Лендинг,</span>
-            <span data-i18n="order.title2">що збирає заявки</span>
-          </h1>
-          <p class="hero__text order-hero__text" data-i18n="order.text">Для малого бізнесу, який шукає клієнтів в Instagram або через рекламу. Ви отримуєте односторінковий сайт: клієнт бачить пропозицію й ціну та залишає заявку з телефона.</p>
-          <div class="hero__actions">
-            <a href="#order-form" class="btn btn--primary" data-i18n="order.cta">Замовити лендинг</a>
-            <a href="#plans" class="btn btn--ghost" data-i18n="order.ctaPlans">Порівняти тарифи</a>
-          </div>
-        </div>
-        <div class="hero__band order-hero__band" aria-hidden="true">
-          <span class="hero__band-text">ORDER</span>
-          <span class="hero__band-meta">KERN · LANDING</span>
-        </div>
+    <!-- ===== Вступ: що це за сторінка і що робити ===== -->
+    <section class="order-intro" id="top">
+      <div class="container">
+        <nav class="crumbs" aria-label="Breadcrumbs">
+          <a href="index.html" data-i18n="nav.home">Головна</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page" data-i18n="nav.order">Замовити</span>
+        </nav>
+        <h1 class="order-intro__title" data-i18n="order.title">Замовити лендинг</h1>
+        <p class="order-intro__text" data-i18n="order.text">Лендинг — це односторінковий сайт для вашого бізнесу: пропозиція, ціни, контакти й форма заявки. Тут можна замовити його одразу: ціна й строк відомі наперед.</p>
+
+        <ol class="order-steps">
+          <li class="order-step">
+            <span class="order-step__num">1</span>
+            <span class="order-step__body">
+              <strong data-i18n="order.s1.title">Оберіть тариф</strong>
+              <span data-i18n="order.s1.text">Два варіанти нижче, з ціною і строком.</span>
+            </span>
+          </li>
+          <li class="order-step">
+            <span class="order-step__num">2</span>
+            <span class="order-step__body">
+              <strong data-i18n="order.s2.title">Залиште заявку</strong>
+              <span data-i18n="order.s2.text">Ім’я та пошта — це займе хвилину.</span>
+            </span>
+          </li>
+          <li class="order-step">
+            <span class="order-step__num">3</span>
+            <span class="order-step__body">
+              <strong data-i18n="order.s3.title">Я відповім протягом дня</strong>
+              <span data-i18n="order.s3.text">Уточнимо зміст сторінки та дедлайн.</span>
+            </span>
+          </li>
+        </ol>
+
+        <p class="order-intro__other">
+          <span data-i18n="order.other">Потрібен не лендинг, а дизайн, бот чи великий сайт?</span>
+          <a href="index.html#contact" data-i18n="order.otherLink">Напишіть мені →</a>
+        </p>
       </div>
     </section>
 
-    <!-- ===== 01 Переваги ===== -->
-    <section class="section" id="benefits">
+    <!-- ===== Крок 1: тарифи ===== -->
+    <section class="section section--graphite order-block" id="plans">
       <div class="container">
         <div class="section__head">
-          <span class="section__num">01</span>
-          <h2 class="section__title" data-i18n="order.benefits.title">Що ви отримуєте</h2>
-        </div>
-        <div class="services">
-          <article class="service">
-            <span class="service__num">01</span>
-            <h3 class="service__title" data-i18n="order.b1.title">Під телефон з першого дня</h3>
-            <p class="service__text" data-i18n="order.b1.text">Перед здачею перевіряю сторінку на ширині 390, 768 і 1440 px. Ваш клієнт читає й замовляє зі смартфона без збільшення.</p>
-          </article>
-          <article class="service">
-            <span class="service__num">02</span>
-            <h3 class="service__title" data-i18n="order.b2.title">Заявка не губиться</h3>
-            <p class="service__text" data-i18n="order.b2.text">Форма перевіряє поля ще до відправлення. У тарифі «Бізнес» заявка одразу приходить вам у Telegram.</p>
-          </article>
-          <article class="service service--accent">
-            <span class="service__num">03</span>
-            <h3 class="service__title" data-i18n="order.b3.title">Фіксовані обсяг і строк</h3>
-            <p class="service__text" data-i18n="order.b3.text">Кількість блоків, кола правок і дедлайн записуємо до старту. Без сюрпризів у рахунку.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== 02 Тарифи ===== -->
-    <section class="section section--graphite" id="plans">
-      <div class="container">
-        <div class="section__head">
-          <span class="section__num">02</span>
-          <h2 class="section__title" data-i18n="order.plans.title">Тарифи</h2>
+          <span class="section__num" data-i18n="order.step1">Крок 1</span>
+          <h2 class="section__title" data-i18n="order.plans.title">Оберіть тариф</h2>
           <p class="section__lead" data-i18n="order.plans.lead">Строк рахується з дня, коли я отримую тексти й фото. Домен і хостинг оплачуються окремо.</p>
         </div>
         <div class="plans">
           <article class="plan" id="plan-start">
             <h3 class="plan__name" data-i18n="order.p1.name">Старт</h3>
+            <p class="plan__for" data-i18n="order.p1.for">Щоб швидко з’явитися в інтернеті й вести туди рекламу.</p>
             <p class="plan__price" data-i18n="order.p1.price">8 500 грн</p>
             <p class="plan__term" data-i18n="order.p1.term">до 7 робочих днів</p>
             <ul class="service__list plan__list">
@@ -118,6 +113,7 @@
           </article>
           <article class="plan plan--accent" id="plan-business">
             <h3 class="plan__name" data-i18n="order.p2.name">Бізнес</h3>
+            <p class="plan__for" data-i18n="order.p2.for">Щоб заявки самі приходили в Telegram, а сторінка була двома мовами.</p>
             <p class="plan__price" data-i18n="order.p2.price">15 000 грн</p>
             <p class="plan__term" data-i18n="order.p2.term">до 12 робочих днів</p>
             <ul class="service__list plan__list">
@@ -133,63 +129,13 @@
       </div>
     </section>
 
-    <!-- ===== 03 Доказ довіри ===== -->
-    <section class="section section--burgundy" id="proof">
-      <div class="container">
-        <div class="section__head">
-          <span class="section__num section__num--light">03</span>
-          <h2 class="section__title" data-i18n="order.proof.title">Перший кейс — цей сайт</h2>
-          <p class="section__lead section__lead--light" data-i18n="order.proof.lead">Клієнтських кейсів у мене ще немає, і я про це кажу чесно. Подивіться, як я працюю, на сайті Kern Studio — я зробив його сам від початку до кінця.</p>
-        </div>
-        <div class="why why--3">
-          <div class="why__item">
-            <h3 class="why__title" data-i18n="order.proof.f1.title">Дві мови</h3>
-            <p class="why__text" data-i18n="order.proof.f1.text">Українська й англійська, перемикання без перезавантаження сторінки.</p>
-          </div>
-          <div class="why__item">
-            <h3 class="why__title" data-i18n="order.proof.f2.title">Конфігуратор</h3>
-            <p class="why__text" data-i18n="order.proof.f2.text">Клієнт сам збирає проєкт і бачить строки, а результат переходить у заявку.</p>
-          </div>
-          <div class="why__item">
-            <h3 class="why__title" data-i18n="order.proof.f3.title">Адаптив</h3>
-            <p class="why__text" data-i18n="order.proof.f3.text">Від 375 px до великого монітора, з повагою до налаштування «менше анімації».</p>
-          </div>
-        </div>
-        <p class="proof__link"><a href="index.html#build" class="btn btn--light" data-i18n="order.proof.btn">Подивитися сайт</a></p>
-      </div>
-    </section>
-
-    <!-- ===== 04 FAQ ===== -->
-    <section class="section" id="faq">
-      <div class="container faq-wrap">
-        <div class="section__head">
-          <span class="section__num">04</span>
-          <h2 class="section__title">FAQ</h2>
-        </div>
-        <div class="faq">
-          <details class="faq__item">
-            <summary data-i18n="order.faq.q1">Що підготувати для замовлення?</summary>
-            <p data-i18n="order.faq.a1">Короткий опис бізнесу, перелік послуг або товарів із цінами, контакти, логотип і фото, якщо вони є. Якщо текстів немає, допоможу скласти структуру.</p>
-          </details>
-          <details class="faq__item">
-            <summary data-i18n="order.faq.q2">Чи входять домен і хостинг у ціну?</summary>
-            <p data-i18n="order.faq.a2">Ні, вони оплачуються окремо й оформлюються на вас. Я допоможу їх обрати й підключу до сайту.</p>
-          </details>
-          <details class="faq__item">
-            <summary data-i18n="order.faq.q3">Що, коли після запуску потрібні зміни?</summary>
-            <p data-i18n="order.faq.a3">Правки в межах тарифу безкоштовні. Подальші оновлення погоджуємо окремо: ви наперед знаєте обсяг і вартість.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== 05 Форма замовлення ===== -->
-    <section class="section contact" id="order-form">
+    <!-- ===== Крок 2: форма ===== -->
+    <section class="section contact order-block" id="order-form">
       <div class="container contact__grid">
         <div class="contact__info">
-          <span class="section__num section__num--light">05</span>
-          <h2 class="contact__title" data-i18n="order.form.title">Замовити лендинг</h2>
-          <p class="contact__lead" data-i18n="order.form.lead">Оберіть тариф і залиште пошту. Я уточню склад сторінки й дедлайн.</p>
+          <span class="section__num section__num--light" data-i18n="order.step2">Крок 2</span>
+          <h2 class="contact__title" data-i18n="order.form.title">Залиште заявку</h2>
+          <p class="contact__lead" data-i18n="order.form.lead">Перевірте тариф, вкажіть ім’я та пошту. Я відповім протягом дня й уточню деталі.</p>
           <p class="order-note"><strong data-i18n="order.form.testTitle">Навчальний режим.</strong> <span data-i18n="order.form.testText">Форма лише перевіряє поля, дані нікуди не надсилаються. Використайте вигадану адресу, наприклад test@example.com.</span></p>
         </div>
 
@@ -219,9 +165,68 @@
             <span class="field__label" data-i18n="order.form.comment">Коментар (необов’язково)</span>
             <textarea name="comment" rows="3" data-i18n-placeholder="order.form.commentPh" placeholder="Наприклад: кав’ярня, потрібен лендинг до відкриття 1 березня"></textarea>
           </label>
-          <button type="submit" class="btn btn--light form__submit" data-i18n="order.form.submit">Перевірити заявку</button>
+          <button type="submit" class="btn btn--light form__submit" data-i18n="order.form.submit">Надіслати заявку</button>
           <p class="form__status" id="order-status" role="status" aria-live="polite"></p>
         </form>
+      </div>
+    </section>
+
+    <!-- ===== Чому зі мною: переваги + доказ довіри ===== -->
+    <section class="section order-block" id="benefits">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__num" data-i18n="order.whyNum">Чому я</span>
+          <h2 class="section__title" data-i18n="order.benefits.title">Що ви отримуєте</h2>
+        </div>
+        <div class="services">
+          <article class="service">
+            <span class="service__num">01</span>
+            <h3 class="service__title" data-i18n="order.b1.title">Під телефон з першого дня</h3>
+            <p class="service__text" data-i18n="order.b1.text">Перед здачею перевіряю сторінку на ширині 390, 768 і 1440 px. Ваш клієнт читає й замовляє зі смартфона без збільшення.</p>
+          </article>
+          <article class="service">
+            <span class="service__num">02</span>
+            <h3 class="service__title" data-i18n="order.b2.title">Заявка не губиться</h3>
+            <p class="service__text" data-i18n="order.b2.text">Форма перевіряє поля ще до відправлення. У тарифі «Бізнес» заявка одразу приходить вам у Telegram.</p>
+          </article>
+          <article class="service">
+            <span class="service__num">03</span>
+            <h3 class="service__title" data-i18n="order.b3.title">Фіксовані обсяг і строк</h3>
+            <p class="service__text" data-i18n="order.b3.text">Кількість блоків, кола правок і дедлайн записуємо до старту. Без сюрпризів у рахунку.</p>
+          </article>
+        </div>
+
+        <div class="proof">
+          <div>
+            <h3 class="proof__title" data-i18n="order.proof.title">Перший кейс — цей сайт</h3>
+            <p class="proof__text" data-i18n="order.proof.text">Клієнтських кейсів у мене ще немає, кажу чесно. Сайт Kern Studio я зробив сам: дві мови, конфігуратор проєкту, адаптив від 375 px.</p>
+          </div>
+          <a href="index.html" class="btn btn--light" data-i18n="order.proof.btn">Подивитися сайт</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="section section--graphite order-block" id="faq">
+      <div class="container faq-wrap">
+        <div class="section__head">
+          <span class="section__num">FAQ</span>
+          <h2 class="section__title" data-i18n="order.faq.title">Питання про замовлення</h2>
+        </div>
+        <div class="faq">
+          <details class="faq__item">
+            <summary data-i18n="order.faq.q1">Що підготувати для замовлення?</summary>
+            <p data-i18n="order.faq.a1">Короткий опис бізнесу, перелік послуг або товарів із цінами, контакти, логотип і фото, якщо вони є. Якщо текстів немає, допоможу скласти структуру.</p>
+          </details>
+          <details class="faq__item">
+            <summary data-i18n="order.faq.q2">Чи входять домен і хостинг у ціну?</summary>
+            <p data-i18n="order.faq.a2">Ні, вони оплачуються окремо й оформлюються на вас. Я допоможу їх обрати й підключу до сайту.</p>
+          </details>
+          <details class="faq__item">
+            <summary data-i18n="order.faq.q3">Що, коли після запуску потрібні зміни?</summary>
+            <p data-i18n="order.faq.a3">Правки в межах тарифу безкоштовні. Подальші оновлення погоджуємо окремо: ви наперед знаєте обсяг і вартість.</p>
+          </details>
+        </div>
       </div>
     </section>
   </main>
